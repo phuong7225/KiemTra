@@ -1,0 +1,15 @@
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\bin\Debug\Ktra.exe.config
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\bin\Debug\Ktra.exe
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\bin\Debug\Ktra.pdb
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\bin\Debug\EntityFramework.dll
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\bin\Debug\EntityFramework.xml
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\obj\Debug\Ktra.csproj.AssemblyReference.cache
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\obj\Debug\Ktra.Form1.resources
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\obj\Debug\Ktra.Properties.Resources.resources
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\obj\Debug\Ktra.csproj.GenerateResource.cache
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\obj\Debug\Ktra.csproj.CoreCompileInputs.cache
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\obj\Debug\Ktra.csproj.Up2Date
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\obj\Debug\Ktra.exe
+C:\Users\ANH PHUONG\source\repos\Ktra\Ktra\obj\Debug\Ktra.pdb
